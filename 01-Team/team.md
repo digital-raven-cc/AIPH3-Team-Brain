@@ -1,16 +1,12 @@
 ---
-working_language: en
+working_language: pl
 ---
 # Team profile
 
-Complete this profile with `team-init`. Update it when the team's scope changes.
-
-- **Team and product:** What we build.
-- **Audience:** Who we serve and what they need to do.
-- **Outcomes:** How we recognize useful progress.
-- **Scope:** Responsibilities, dependencies and constraints.
-- **Tools and sources:** Where tasks, data and authoritative documents live.
-
-`working_language` sets the language of new team content, for example `en` or `pl`. It does not translate existing sources or change the private brain's language.
+- **Team and product:** DoRoboty.ai — portal dla rekruterów firm i dla kandydatów; skupiony na ofertach pracy związanych z AI.
+- **Audience:** Dla rekruterów, którzy szukają pracowników AI; dla pracowników, którzy szukają pracy w AI.
+- **Outcomes:** Skuteczne dopasowanie ofert pracy AI do kandydatów; wzrost liczby aktywnych rekrutacji i zadowolenia użytkowników.
+- **Scope:** CEO, PM, DevOps i 3 programistów. Zespół odpowiada za rozwój portalu, infrastrukturę, matching ofert-kandydaci oraz wsparcie rekruterów.
+- **Tools and sources:** GitHub (kod, PR, issues), Notion/Confluence (dokumentacja), Slack (komunikacja), Google Analytics / Mixpanel (metryki).
 
 [Context map](context-entry.md) · [Ownership](owners.md)
